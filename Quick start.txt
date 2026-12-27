@@ -1,0 +1,48 @@
+NOCTURNE
+Ten live animations for Windows 10 and 11 (x64)
+
+TRY IT
+
+1. Open Nocturne.exe. If you downloaded the ZIP, extract it first.
+2. Press F11 or choose Full screen. Move the mouse or press a key to return.
+3. Choose Shuffle all or Selected only, then Save settings. Closing the gallery
+   without saving discards your edits. No background app needs to stay open.
+
+USE IT AS YOUR WINDOWS SCREEN SAVER
+
+Choose Set as Windows screen saver in the gallery and confirm. This saves your
+settings, copies Nocturne.scr to %LOCALAPPDATA%\Nocturne, and asks Windows to
+select it for your account. Check the Wait setting and click Apply or OK.
+
+You can also use Windows' Install command on Nocturne.scr in a permanent folder.
+On Windows 11 it may appear under Show more options. Keep that file in place
+while Windows is using it. The .exe and .scr contain the same program.
+
+OLED SETTINGS
+
+The defaults shuffle once a minute at 30 FPS with a 68% color ceiling. After
+10 minutes of playback the image fades to black and rendering stops. The
+slider changes the rendered colors. Panel brightness is set on the monitor.
+
+For less activity, select 15 or 24 FPS and a five-minute fade. Keep the panel's
+OLED care features enabled and set Windows to switch the display off when idle.
+A moving image cannot guarantee protection from burn-in. Screen saver wait time,
+display sleep, and sign-in requirements are controlled separately by Windows.
+
+KEYS
+
+Left / Right  Browse scenes or change a focused option
+Tab           Move between controls (Shift + Tab goes back)
+Enter         Activate the focused control or preview a scene
+F11           Full screen
+Escape        Return from preview or close the gallery
+
+CHANGE OR REMOVE
+
+Search Windows for "Change screen saver" and select Settings to edit Nocturne.
+To remove it, select another saver or (None) and click Apply. Close the dialog.
+You can then remove the Nocturne files in %LOCALAPPDATA%\Nocturne and any
+portable copies. Settings are saved in that folder as settings.ini.
+
+The program runs locally. It uses no photos, video loops, downloads, networking
+or sound. Nocturne is a locally built, unsigned application.
