@@ -91,3 +91,7 @@ Reuse one `Frame` across draws. Supply elapsed session seconds to `Playback::sam
 - The Windows WARP fallback limits full-screen drawing to 15 FPS and a 1280-pixel long edge. The gallery caches its controls and thumbnails. They never appear in the full-screen render pass.
 
 See [verification notes](VERIFICATION.md) for measurements, test commands and limitations.
+
+## License
+
+Nocturne and the `winsaver` Rust library are available under the [MIT License](LICENSE). See [third-party notices](THIRD-PARTY-NOTICES.txt) for dependency licenses.

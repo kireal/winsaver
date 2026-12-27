@@ -2,6 +2,7 @@
 name = "winsaver"
 version = "1.0.0"
 edition = "2024"
+license = "MIT"
 description = "Nocturne — a library of low-light generative Windows screen savers"
 publish = false
 default-run = "nocturne"

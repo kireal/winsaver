@@ -33,7 +33,7 @@ try {
 
     $out = Join-Path $PSScriptRoot 'dist'
     New-Item -ItemType Directory -Path $out -Force | Out-Null
-    $files = 'Nocturne.exe', 'Nocturne.scr', 'Quick start.txt', 'THIRD-PARTY-NOTICES.txt'
+    $files = 'Nocturne.exe', 'Nocturne.scr', 'Quick start.txt', 'LICENSE', 'THIRD-PARTY-NOTICES.txt'
     foreach ($file in $files) {
         $source = if ($file -like 'Nocturne.*') { 'target\release\nocturne.exe' } else { $file }
         Copy-Item -LiteralPath $source -Destination (Join-Path $out $file) -Force
@@ -42,7 +42,7 @@ try {
     $archive = Join-Path $out 'Nocturne-Windows-x64.zip'
     Compress-Archive -LiteralPath $paths -DestinationPath $archive -CompressionLevel Optimal -Force
     $sources = '.cargo', '.gitattributes', 'assets', 'docs', 'examples', 'src', 'tests', 'build.rs', 'Cargo.toml',
-        'Cargo.lock', 'package.ps1', '.gitignore', 'Quick start.txt', 'THIRD-PARTY-NOTICES.txt',
+        'Cargo.lock', 'package.ps1', '.gitignore', 'Quick start.txt', 'LICENSE', 'THIRD-PARTY-NOTICES.txt',
         'README.md', 'VERIFICATION.md'
     $sourceArchive = Join-Path $out 'Nocturne-source.zip'
     Compress-Archive -LiteralPath $sources -DestinationPath $sourceArchive -CompressionLevel Optimal -Force
